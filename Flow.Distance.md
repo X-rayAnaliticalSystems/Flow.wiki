@@ -6,6 +6,7 @@
 * Скорость течения, м/с
 * Поперечная длина фронта, м
 `
+
 def distance(u,p,h,v,Bd): # finess,quant, deep, velocity, front
     
     C=18.5*pow(I,-0.1) # coefficient
