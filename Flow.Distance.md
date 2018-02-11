@@ -20,7 +20,8 @@
 `
 ## Выходные данные
 Xk - массив дистанций, на которых концентрация частиц выше заданного уровня
-def distance(u,p,h,v,Bd): # finess,quant, deep, velocity, front
+
+`def distance(u,p,h,v,Bd): # finess,quant, deep, velocity, front
     
     C=18.5*pow(I,-0.1) # coefficient
     N=((0.7*C+6)*C)/g # coeffitient
